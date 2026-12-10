@@ -1,7 +1,5 @@
 # Optimizing Detection Thresholds for Machine Learning-Based APT Detection
 
-**Author:** Joshua Enoch Maxwellson  
-
 ## Overview
 
 This project examines how the decision threshold of machine-learning classifiers affects the detection of advanced persistent threat (APT) traffic. Logistic regression, random forest and XGBoost models are trained on the SCVIC-APT-2021 benchmark, and their thresholds are selected on validation data with five criteria (the 0.50 default, maximum F1-score, Youden's J, minimum expected cost and maximum recall under a false-positive-rate limit) and then evaluated on the held-out test set. The test set is not used to tune the models or select the thresholds.
