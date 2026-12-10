@@ -1,7 +1,6 @@
 # Optimizing Detection Thresholds for Machine Learning-Based APT Detection
 
-**Author:** Josh Enoch Maxwellson  
-**Course:** IT 745 - Machine Learning in Cybersecurity
+**Author:** Joshua Enoch Maxwellson  
 
 ## Overview
 
