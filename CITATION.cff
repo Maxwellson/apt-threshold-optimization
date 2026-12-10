@@ -3,7 +3,7 @@ message: "If you use this code, please cite it as below."
 title: "Optimizing Detection Thresholds for Machine Learning-Based APT Detection: code and results"
 authors:
   - family-names: "Maxwellson"
-    given-names: "Josh Enoch"
+    given-names: "Joshua Enoch"
 license: MIT
 date-released: 2026-12-10
 version: "1.0.0"
