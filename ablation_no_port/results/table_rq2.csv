@@ -1,0 +1,4 @@
+model,test set,t_maxF1,delta_F1,seeds_CI_above_0,seeds_CI_below_0,max_mcnemar_p,holm_adj_p
+Logistic Regression,full test set,0.98 ± 0.00,0.0308 ± 0.0037,5/5,0/5,<0.0001,<0.0001
+Random Forest,full test set,0.56 ± 0.06,0.0010 ± 0.0060,1/5,1/5,1.0000,1.0000
+XGBoost,full test set,0.88 ± 0.06,0.0108 ± 0.0103,2/5,0/5,0.3833,0.7666

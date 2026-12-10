@@ -1,0 +1,16 @@
+model,stage,n_flows,recall @0.50,recall @Max-F1
+Logistic Regression,DataExfiltration,74,1.0,1.0
+Logistic Regression,InitialCompromise,77,0.805,0.688
+Logistic Regression,LateralMovement,142,0.958,0.817
+Logistic Regression,Pivoting,360,0.994,0.978
+Logistic Regression,Reconnaissance,251,0.992,0.948
+Random Forest,DataExfiltration,74,1.0,1.0
+Random Forest,InitialCompromise,77,0.922,0.896
+Random Forest,LateralMovement,142,0.944,0.937
+Random Forest,Pivoting,360,0.972,0.947
+Random Forest,Reconnaissance,251,0.972,0.968
+XGBoost,DataExfiltration,74,1.0,1.0
+XGBoost,InitialCompromise,77,0.935,0.922
+XGBoost,LateralMovement,142,0.972,0.915
+XGBoost,Pivoting,360,0.994,0.992
+XGBoost,Reconnaissance,251,0.98,0.972

@@ -1,0 +1,4 @@
+model,brier
+Logistic Regression,0.0067 ± 0.0003
+Random Forest,0.0010 ± 0.0001
+XGBoost,0.0015 ± 0.0001

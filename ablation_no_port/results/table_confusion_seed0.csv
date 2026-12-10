@@ -1,0 +1,7 @@
+model,criterion,threshold,tp,fn,fp,tn
+Logistic Regression,Default 0.50,0.5,879,25,176,55407
+Logistic Regression,Max F1,0.98,833,71,64,55519
+Random Forest,Default 0.50,0.5,873,31,25,55558
+Random Forest,Max F1,0.63,860,44,20,55563
+XGBoost,Default 0.50,0.5,888,16,53,55530
+XGBoost,Max F1,0.82,876,28,30,55553
