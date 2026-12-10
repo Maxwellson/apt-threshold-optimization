@@ -1,0 +1,31 @@
+model,rank,feature,importance,std
+Logistic Regression,1,Bwd Header Length,0.9492,0.0007
+Logistic Regression,2,Bwd Packet Length Max,0.8842,0.0074
+Logistic Regression,3,ACK Flag Count,0.8489,0.0093
+Logistic Regression,4,Bwd Bytes/Bulk Avg,0.826,0.01
+Logistic Regression,5,Fwd Header Length,0.7511,0.0132
+Logistic Regression,6,Subflow Fwd Packets,0.6396,0.0069
+Logistic Regression,7,Subflow Fwd Bytes,0.5984,0.0133
+Logistic Regression,8,Packet Length Min,0.5729,0.0091
+Logistic Regression,9,Average Packet Size,0.5421,0.0156
+Logistic Regression,10,Protocol,0.2914,0.0058
+Random Forest,1,Dst Port,0.3197,0.0197
+Random Forest,2,Packet Length Variance,0.01,0.0017
+Random Forest,3,Packet Length Mean,0.0089,0.0028
+Random Forest,4,Packet Length Std,0.0088,0.0021
+Random Forest,5,Packet Length Max,0.0079,0.0018
+Random Forest,6,Flow IAT Min,0.0076,0.003
+Random Forest,7,Fwd IAT Max,0.0071,0.0015
+Random Forest,8,Flow IAT Std,0.0071,0.0013
+Random Forest,9,Average Packet Size,0.0065,0.0027
+Random Forest,10,Flow Bytes/s,0.0061,0.0014
+XGBoost,1,Dst Port,0.7347,0.0325
+XGBoost,2,Flow IAT Min,0.0035,0.0005
+XGBoost,3,ACK Flag Count,0.0019,0.0007
+XGBoost,4,FWD Init Win Bytes,0.0017,0.0003
+XGBoost,5,Fwd Header Length,0.001,0.0008
+XGBoost,6,Bwd Header Length,0.0005,0.0001
+XGBoost,7,RST Flag Count,0.0004,0.0001
+XGBoost,8,Bwd Packets/s,0.0003,0.0002
+XGBoost,9,Fwd Act Data Pkts,0.0002,0.0001
+XGBoost,10,Fwd PSH Flags,0.0002,0.0

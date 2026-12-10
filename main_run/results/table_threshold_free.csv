@@ -1,0 +1,9 @@
+,,PR-AUC,PR-AUC,ROC-AUC,ROC-AUC
+,,mean,std,mean,std
+model,split,,,,
+Logistic Regression,test,0.9558,0.0032,0.9987,0.0003
+Logistic Regression,val,0.9659,0.0018,0.9987,0.0003
+Random Forest,test,0.9986,0.0004,1.0,0.0
+Random Forest,val,0.9986,0.0007,1.0,0.0
+XGBoost,test,0.999,0.0004,1.0,0.0
+XGBoost,val,0.9995,0.0002,1.0,0.0

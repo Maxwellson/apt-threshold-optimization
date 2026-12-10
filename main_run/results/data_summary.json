@@ -1,0 +1,47 @@
+{
+  "train_rows_raw":259120,
+  "train_rows_clean":206610,
+  "test_rows":56487,
+  "n_features":67,
+  "train_apt_pct":2.069,
+  "test_apt_pct":1.6,
+  "dup_in_train":52510,
+  "dup_in_test":9152,
+  "test_rows_in_train":513,
+  "conflicting_patterns":1,
+  "dropped_id_cols":[
+    "Flow ID",
+    "Src IP",
+    "Src Port",
+    "Dst IP",
+    "Timestamp"
+  ],
+  "dropped_other_text":[
+
+  ],
+  "dropped_constant":[
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Bytes\/Bulk Avg",
+    "Fwd Packet\/Bulk Avg",
+    "Fwd Bulk Rate Avg",
+    "Subflow Bwd Packets",
+    "Active Std"
+  ],
+  "dropped_time_encoding":[
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "benign_labels":[
+    "NormalTraffic"
+  ],
+  "attack_labels":[
+    "DataExfiltration",
+    "InitialCompromise",
+    "LateralMovement",
+    "Pivoting",
+    "Reconnaissance"
+  ]
+}
